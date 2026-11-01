@@ -336,7 +336,7 @@ export function renderLegal(type: LegalType) {
           <P>
             Mit der Nutzung der KI-Assistenten, der Funktionen zur Erzeugung von Bildern und Videos
             sowie der Spracheingabe willigt der Nutzer in eine solche grenzüberschreitende
-            Übermittlung ein. Ist die
+            Übermittlung ein, einschließlich der Übermittlung von Daten in die VR China. Ist die
             grenzüberschreitende Übermittlung für den Nutzer nicht hinnehmbar, so sollte er von der
             Nutzung der entsprechenden Funktionen der Anwendung absehen. Teilen Sie den
             KI-Assistenten keine Angaben mit, deren Übermittlung außerhalb der Russischen
@@ -523,7 +523,7 @@ export function renderLegal(type: LegalType) {
             vorgesehenen Fälle.
           </P>
 
-          <H3>4.1. Übermittlung personenbezogener Daten in Drittländer</H3>
+          <H3>4.1. Übermittlung personenbezogener Daten in Drittländer, insbesondere in die VR China</H3>
           <P>
             Ein Teil der aufgeführten Anbieter befindet sich außerhalb der Russischen Föderation;
             deshalb willigt der Nutzer auch in die grenzüberschreitende Übermittlung seiner

@@ -314,7 +314,8 @@ export function renderLegal(type: LegalType) {
           </P>
           <P>
             By using AI assistants, the image- and video-generation features and voice input, the
-            user consents to such cross-border transfer. If such a transfer is unacceptable to
+            user consents to such cross-border transfer, including transfer to the PRC. If such a
+            transfer is unacceptable to
             the user, they should refrain from using the corresponding
             features of the Application. Do not disclose to AI assistants any information whose
             transfer outside the Russian Federation is unacceptable to you.
@@ -483,7 +484,7 @@ export function renderLegal(type: LegalType) {
             other transfers are performed except where directly required by Russian law.
           </P>
 
-          <H3>4.1. Cross-border transfer of personal data</H3>
+          <H3>4.1. Cross-border transfer of personal data, including to the PRC</H3>
           <P>
             Some of the vendors listed above are located outside the Russian Federation, and the
             user therefore also consents to the cross-border transfer of their personal data

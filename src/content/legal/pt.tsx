@@ -335,7 +335,7 @@ export function renderLegal(type: LegalType) {
           <P>
             Ao utilizar os assistentes de IA, as funcionalidades de geração de imagens e de vídeo e
             a introdução por voz, o utilizador dá o seu consentimento para essa transferência
-            internacional. Se a transferência
+            internacional, incluindo a transferência de dados para a RPC. Se a transferência
             internacional lhe for inaceitável, o utilizador deve abster-se de utilizar as
             funcionalidades correspondentes da Aplicação. Não comunique aos assistentes de IA
             informação cuja transferência para fora da Federação da Rússia lhe seja inadmissível.
@@ -518,7 +518,7 @@ export function renderLegal(type: LegalType) {
             casos expressamente previstos pela legislação da Federação da Rússia.
           </P>
 
-          <H3>4.1. Transferência internacional de dados pessoais</H3>
+          <H3>4.1. Transferência internacional de dados pessoais, incluindo para a RPC</H3>
           <P>
             Parte dos fornecedores enumerados encontra-se fora da Federação da Rússia, pelo que o
             utilizador dá igualmente o seu consentimento para a transferência internacional dos seus

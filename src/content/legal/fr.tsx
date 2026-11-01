@@ -338,7 +338,8 @@ export function renderLegal(type: LegalType) {
           </P>
           <P>
             En utilisant les assistants IA, les fonctions de génération d’images et de vidéos ainsi
-            que la saisie vocale, l’utilisateur consent à ce transfert transfrontalier. Si le
+            que la saisie vocale, l’utilisateur consent à ce transfert transfrontalier, y compris
+            au transfert de données vers la RPC. Si le
             transfert transfrontalier lui est
             inacceptable, il lui appartient de renoncer à l’utilisation des fonctionnalités
             correspondantes de l’Application. Ne communiquez pas aux assistants IA d’informations
@@ -529,7 +530,7 @@ export function renderLegal(type: LegalType) {
             Russie.
           </P>
 
-          <H3>4.1. Transfert transfrontalier de données à caractère personnel</H3>
+          <H3>4.1. Transfert transfrontalier de données à caractère personnel, y compris vers la RPC</H3>
           <P>
             Une partie des prestataires énumérés ci-dessus est établie hors de la Fédération de
             Russie ; l’utilisateur consent donc également au transfert transfrontalier de ses
