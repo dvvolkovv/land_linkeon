@@ -145,7 +145,7 @@ export function renderLegal(type: LegalType) {
 
       {type === 'privacy' && (
         <>
-          <div className="text-xs text-gray-500">Version du 25 octobre 2026</div>
+          <div className="text-xs text-gray-500">Version du 1er novembre 2026</div>
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 space-y-1">
             <div className="font-semibold text-gray-900">Responsable du traitement des données à caractère personnel</div>
             <div><strong>Dénomination :</strong> Dmitry Viktorovich Volkov</div>
@@ -227,6 +227,24 @@ export function renderLegal(type: LegalType) {
               d’hébergement : États-Unis
             </li>
             <li>
+              <strong>Alibaba Cloud</strong> (Qwen) — élaboration des réponses des assistants IA et
+              traitement en arrière-plan des échanges et du profil à la place de Claude : lorsque
+              le Responsable du traitement sélectionne le modèle Qwen pour tous les utilisateurs
+              ou pour un compte donné, ainsi qu’en solution de repli en cas de défaillance du
+              modèle Claude. Pays d’hébergement : Singapour (selon les conditions de l’offre du
+              prestataire, les calculs du modèle peuvent aussi être effectués dans d’autres pays)
+            </li>
+            <li>
+              <strong>Moonshot AI</strong> (Kimi) — élaboration des réponses des assistants IA et
+              traitement en arrière-plan des échanges et du profil à la place de Claude : lorsque
+              le Responsable du traitement sélectionne le modèle Kimi pour tous les utilisateurs
+              ou pour un compte donné, ainsi qu’en solution de repli en cas de défaillance du
+              modèle Claude. Selon les conditions de Moonshot AI, celle-ci est en droit
+              d’utiliser les requêtes et réponses qui lui sont transmises, après anonymisation,
+              pour entraîner ses modèles ; le Responsable du traitement ne s’est pas opposé à
+              cette utilisation. Pays d’hébergement : République populaire de Chine
+            </li>
+            <li>
               <strong>OpenAI</strong> — appels et réunions vocaux avec les assistants IA (modèle
               vocal en temps réel), synthèse vocale de textes dans des langues autres que le russe,
               reconnaissance et synthèse vocale des messages vocaux dans Telegram, recherche
@@ -296,7 +314,11 @@ export function renderLegal(type: LegalType) {
             ElevenLabs), y compris l’échantillon audio de la voix de l’utilisateur lorsque la
             fonction de sonorisation des vidéos par sa propre voix est utilisée. L’audio des
             appels et réunions vocaux ainsi que les messages vocaux dans Telegram sont traités
-            hors du territoire de la Fédération de Russie (OpenAI). La reconnaissance
+            hors du territoire de la Fédération de Russie (OpenAI). Lorsque les requêtes sont
+            traitées par le modèle Qwen ou Kimi (voir la section 3), des données sont également
+            transférées vers Singapour (Alibaba Cloud ; les calculs du modèle peuvent aussi être
+            effectués dans d’autres pays) ou vers la République populaire de Chine
+            (Moonshot AI). La reconnaissance
             vocale lors de la saisie vocale et la synthèse vocale de textes en russe sont
             effectuées sur le territoire de la Fédération de Russie (Yandex SpeechKit).
           </P>
@@ -416,7 +438,7 @@ export function renderLegal(type: LegalType) {
 
       {type === 'pdn' && (
         <>
-          <div className="text-xs text-gray-500">Version du 25 octobre 2026</div>
+          <div className="text-xs text-gray-500">Version du 1er novembre 2026</div>
           <P>
             En s’inscrivant et en utilisant l’Application LINKEON.IO, l’utilisateur consent à ce
             que Dmitry Viktorovich Volkov (INN 463404496646, adresse électronique
@@ -465,7 +487,14 @@ export function renderLegal(type: LegalType) {
             Aux fins du traitement des requêtes IA, les données à caractère personnel sont
             transmises à des prestataires tiers : OpenAI (États-Unis), Anthropic (États-Unis),
             Google (États-Unis), ElevenLabs (États-Unis), Yandex SpeechKit (Fédération de Russie), ainsi qu’à d’autres services d’IA mobilisés
-            pour certaines fonctionnalités de l’Application.
+            pour certaines fonctionnalités de l’Application. Lorsque les requêtes IA sont traitées
+            par le modèle Qwen ou Kimi (au choix du Responsable du traitement, pour tous les
+            utilisateurs ou pour un compte donné, ou en solution de repli en cas de défaillance
+            du modèle Claude), les données à caractère personnel sont également transmises à
+            Alibaba Cloud (Singapour ; modèles Qwen) ou à Moonshot AI (République populaire de
+            Chine ; modèles Kimi). Selon les conditions de Moonshot AI, celle-ci est en droit
+            d’utiliser les données qui lui sont transmises, après anonymisation, pour entraîner
+            ses modèles ; le Responsable du traitement ne s’est pas opposé à cette utilisation.
           </P>
           <P>
             Sont transmis : le texte des messages et des requêtes de l’utilisateur, l’historique de
@@ -496,7 +525,10 @@ export function renderLegal(type: LegalType) {
           <P>
             Des données sont transférées vers les États-Unis (OpenAI, Anthropic, Google,
             ElevenLabs). L’audio des appels et réunions vocaux ainsi que les messages vocaux dans
-            Telegram sont traités hors du territoire de la Fédération de Russie (OpenAI). Le
+            Telegram sont traités hors du territoire de la Fédération de Russie (OpenAI). Lorsque
+            les requêtes IA sont traitées par le modèle Qwen ou Kimi, des données sont également
+            transférées vers Singapour (Alibaba Cloud) ou vers la République populaire de Chine
+            (Moonshot AI). Le
             transfert transfrontalier est décrit en détail à la section 3.1 de la
             Politique de confidentialité.
           </P>

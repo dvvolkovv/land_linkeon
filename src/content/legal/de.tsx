@@ -145,7 +145,7 @@ export function renderLegal(type: LegalType) {
 
       {type === 'privacy' && (
         <>
-          <div className="text-xs text-gray-500">Fassung vom 25. Oktober 2026</div>
+          <div className="text-xs text-gray-500">Fassung vom 1. November 2026</div>
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 space-y-1">
             <div className="font-semibold text-gray-900">
               Verantwortlicher für die Verarbeitung personenbezogener Daten
@@ -228,6 +228,24 @@ export function renderLegal(type: LegalType) {
               und des KI-Supports, Personensuche und Kompatibilitätsanalyse. Sitzland: USA
             </li>
             <li>
+              <strong>Alibaba Cloud</strong> (Qwen) — Erstellung der Antworten der KI-Assistenten
+              und Hintergrundverarbeitung von Schriftverkehr und Profil anstelle von Claude: wenn
+              der Verantwortliche das Modell Qwen für alle Nutzer oder für ein einzelnes Konto
+              auswählt, sowie als Ausweichlösung bei einem Ausfall des Modells Claude. Sitzland:
+              Singapur (nach den Tarifbedingungen des Anbieters können die Berechnungen des
+              Modells auch in anderen Ländern erfolgen)
+            </li>
+            <li>
+              <strong>Moonshot AI</strong> (Kimi) — Erstellung der Antworten der KI-Assistenten
+              und Hintergrundverarbeitung von Schriftverkehr und Profil anstelle von Claude: wenn
+              der Verantwortliche das Modell Kimi für alle Nutzer oder für ein einzelnes Konto
+              auswählt, sowie als Ausweichlösung bei einem Ausfall des Modells Claude. Nach den
+              Bedingungen von Moonshot AI ist das Unternehmen berechtigt, die ihm übermittelten
+              Anfragen und Antworten nach einer Anonymisierung zum Training seiner Modelle zu
+              verwenden; einer solchen Verwendung hat der Verantwortliche nicht widersprochen.
+              Sitzland: Volksrepublik China
+            </li>
+            <li>
               <strong>OpenAI</strong> — Sprachanrufe und Meetings mit den KI-Assistenten
               (Echtzeit-Sprachmodell), Sprachausgabe von Texten in anderen Sprachen als Russisch,
               Erkennung und Vertonung von Sprachnachrichten in Telegram, semantische Suche sowie
@@ -294,7 +312,10 @@ export function renderLegal(type: LegalType) {
             anderem die Stimmprobe des Nutzers bei Nutzung der Funktion zur Vertonung von Videos
             mit der eigenen Stimme. Das Audio von Sprachanrufen und Meetings sowie
             Sprachnachrichten in Telegram werden außerhalb der Russischen Föderation verarbeitet
-            (OpenAI). Die Spracherkennung bei der Spracheingabe und die
+            (OpenAI). Wenn Anfragen vom Modell Qwen oder Kimi verarbeitet werden (siehe
+            Abschnitt 3), werden Daten außerdem nach Singapur (Alibaba Cloud; die Berechnungen
+            des Modells können auch in anderen Ländern erfolgen) oder in die Volksrepublik China
+            (Moonshot AI) übermittelt. Die Spracherkennung bei der Spracheingabe und die
             Sprachausgabe von Texten auf Russisch erfolgen auf dem Gebiet der Russischen
             Föderation (Yandex SpeechKit).
           </P>
@@ -415,7 +436,7 @@ export function renderLegal(type: LegalType) {
 
       {type === 'pdn' && (
         <>
-          <div className="text-xs text-gray-500">Fassung vom 25. Oktober 2026</div>
+          <div className="text-xs text-gray-500">Fassung vom 1. November 2026</div>
           <P>
             Mit der Registrierung und der Nutzung der Anwendung LINKEON.IO willigt der Nutzer
             gegenüber Dmitry Viktorovich Volkov (INN 463404496646, E-Mail support@linkeon.io),
@@ -462,7 +483,14 @@ export function renderLegal(type: LegalType) {
             Zur Verarbeitung der KI-Anfragen werden personenbezogene Daten an Anbieter aus
             Drittunternehmen übermittelt: OpenAI (USA), Anthropic (USA), Google (USA),
             ElevenLabs (USA), Yandex SpeechKit (Russische Föderation) sowie an sonstige KI-Dienste, die für einzelne
-            Funktionen der Anwendung herangezogen werden.
+            Funktionen der Anwendung herangezogen werden. Wenn KI-Anfragen vom Modell Qwen oder
+            Kimi verarbeitet werden — nach Wahl des Verantwortlichen für alle Nutzer oder für ein
+            einzelnes Konto oder als Ausweichlösung bei einem Ausfall des Modells Claude —, werden
+            personenbezogene Daten außerdem an Alibaba Cloud (Singapur; Modelle Qwen) oder an
+            Moonshot AI (Volksrepublik China; Modelle Kimi) übermittelt. Nach den Bedingungen von
+            Moonshot AI ist das Unternehmen berechtigt, die ihm übermittelten Daten nach einer
+            Anonymisierung zum Training seiner Modelle zu verwenden; einer solchen Verwendung hat
+            der Verantwortliche nicht widersprochen.
           </P>
           <P>
             Übermittelt werden: der Text der Nachrichten und Anfragen des Nutzers, der Verlauf des
@@ -491,7 +519,9 @@ export function renderLegal(type: LegalType) {
           <P>
             Daten werden in die USA übermittelt (OpenAI, Anthropic, Google, ElevenLabs). Das
             Audio von Sprachanrufen und Meetings sowie Sprachnachrichten in Telegram werden
-            außerhalb der Russischen Föderation verarbeitet (OpenAI). Eine
+            außerhalb der Russischen Föderation verarbeitet (OpenAI). Wenn KI-Anfragen vom Modell
+            Qwen oder Kimi verarbeitet werden, werden Daten außerdem nach Singapur (Alibaba Cloud)
+            oder in die Volksrepublik China (Moonshot AI) übermittelt. Eine
             ausführliche Beschreibung der grenzüberschreitenden Übermittlung findet sich in
             Abschnitt 3.1 der Datenschutzerklärung.
           </P>

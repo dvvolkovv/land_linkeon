@@ -92,7 +92,7 @@ export function renderLegal(type: LegalType) {
 
       {type === 'privacy' && (
         <>
-          <div className="text-xs text-gray-500">2026年10月25日修订版</div>
+          <div className="text-xs text-gray-500">2026年11月1日修订版</div>
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 space-y-1">
             <div className="font-semibold text-gray-900">个人信息处理者</div>
             <div><strong>名称：</strong>Dmitry Viktorovich Volkov</div>
@@ -143,6 +143,12 @@ export function renderLegal(type: LegalType) {
               <strong>Anthropic</strong>（Claude）——生成 AI 助手与 AI 客服的回复、找人与契合度分析。所在国家：美国
             </li>
             <li>
+              <strong>Alibaba Cloud</strong>（Qwen）——代替 Claude 生成 AI 助手的回复，并在后台处理对话与档案：适用于处理者为全部用户或个别账户选用 Qwen 模型的情形，以及 Claude 模型发生故障时作为备用方案。所在国家：新加坡（根据供应商的套餐条款，模型的计算也可能在其他国家进行）
+            </li>
+            <li>
+              <strong>Moonshot AI</strong>（Kimi）——代替 Claude 生成 AI 助手的回复，并在后台处理对话与档案：适用于处理者为全部用户或个别账户选用 Kimi 模型的情形，以及 Claude 模型发生故障时作为备用方案。根据 Moonshot AI 的条款，其有权在去标识化处理后将收到的请求与回复用于训练自身模型；处理者未就此类使用申请退出。所在国家：中华人民共和国
+            </li>
+            <li>
               <strong>OpenAI</strong>——与 AI 助手的语音通话和语音会议（实时语音模型）、非俄语文本的语音合成、Telegram 中语音消息的识别与语音合成、语义搜索，以及辅助性文本处理（润色口述文本、解析日历事件、小组件中的提示）。所在国家：美国
             </li>
             <li>
@@ -166,7 +172,7 @@ export function renderLegal(type: LegalType) {
 
           <H3>3.1. 个人信息的跨境传输</H3>
           <P>第 3 条所列的部分供应商位于俄罗斯联邦境外。处理用户请求将导致 2006 年 7 月 27 日第 152-FZ 号联邦法律《个人数据法》第 12 条意义上的个人信息跨境传输。</P>
-          <P>数据会传输至美国（OpenAI、Anthropic、Google、ElevenLabs），其中包括用户在使用以本人声音为视频配音功能时的声音样本。与 AI 助手的语音通话和语音会议的音频，以及 Telegram 中的语音消息，均在俄罗斯联邦境外处理（OpenAI）。语音输入的语音识别以及俄语文本的语音合成在俄罗斯联邦境内完成（Yandex SpeechKit）。</P>
+          <P>数据会传输至美国（OpenAI、Anthropic、Google、ElevenLabs），其中包括用户在使用以本人声音为视频配音功能时的声音样本。与 AI 助手的语音通话和语音会议的音频，以及 Telegram 中的语音消息，均在俄罗斯联邦境外处理（OpenAI）。由 Qwen 或 Kimi 模型处理请求时（见第 3 条），数据还会传输至新加坡（Alibaba Cloud；模型的计算也可能在其他国家进行）或中华人民共和国（Moonshot AI）。语音输入的语音识别以及俄语文本的语音合成在俄罗斯联邦境内完成（Yandex SpeechKit）。</P>
           <P>使用 AI 助手、图像与视频生成功能以及语音输入，即表示用户同意上述跨境传输。若用户无法接受跨境传输，则应避免使用本应用的相应功能。请勿向 AI 助手提供您认为不得传输至俄罗斯联邦境外的信息。</P>
 
           <H3>4. 向第三方提供数据</H3>
@@ -235,7 +241,7 @@ export function renderLegal(type: LegalType) {
 
       {type === 'pdn' && (
         <>
-          <div className="text-xs text-gray-500">2026年10月25日修订版</div>
+          <div className="text-xs text-gray-500">2026年11月1日修订版</div>
           <P>用户注册并使用 LINKEON.IO 应用，即表示同意 Dmitry Viktorovich Volkov（纳税人识别号 INN 463404496646，邮箱 support@linkeon.io，以下简称“个人信息处理者”）按照下列条件处理其个人信息。</P>
 
           <H3>1. 个人信息的范围</H3>
@@ -265,13 +271,13 @@ export function renderLegal(type: LegalType) {
           <P>收集、记录、系统化、累积、存储、更正（更新、修改）、提取、使用、传输（提供、开放访问）、去标识化、封锁、删除、销毁个人信息——既包括使用自动化手段的方式，也包括不使用自动化手段的方式。</P>
 
           <H3>4. 向第三方提供数据</H3>
-          <P>为处理 AI 请求，个人信息会传输给下列第三方供应商：OpenAI（美国）、Anthropic（美国）、Google（美国）、ElevenLabs（美国）、Yandex SpeechKit（俄罗斯联邦），以及为本应用个别功能而引入的其他 AI 服务。</P>
+          <P>为处理 AI 请求，个人信息会传输给下列第三方供应商：OpenAI（美国）、Anthropic（美国）、Google（美国）、ElevenLabs（美国）、Yandex SpeechKit（俄罗斯联邦），以及为本应用个别功能而引入的其他 AI 服务。由 Qwen 或 Kimi 模型处理 AI 请求时（由处理者为全部用户或个别账户选用，或在 Claude 模型发生故障时作为备用方案），个人信息还会传输给 Alibaba Cloud（新加坡；Qwen 模型）或 Moonshot AI（中华人民共和国；Kimi 模型）。根据 Moonshot AI 的条款，其有权在去标识化处理后将收到的数据用于训练自身模型；处理者未就此类使用申请退出。</P>
           <P>所传输的内容包括：用户的消息与请求文本、与助手的对话历史、档案上下文（名字、姓氏、兴趣、价值观、技能、意向）、上传的图像与音频、语音输入时的音频流、使用以本人声音为视频配音功能时的声音样本，以及与 AI 助手的语音通话和语音会议的音频、Linkeon Telegram 机器人中的语音消息。对话与档案的内容按原样传输，不作去标识化处理。用户标识符与手机号码不会传输给 AI 供应商。</P>
           <P>支付数据传输给经认证的支付聚合机构（YooKassa 等）。除俄罗斯联邦法律明确规定的情形外，个人信息不会传输给其他第三方。</P>
 
           <H3>4.1. 个人信息的跨境传输</H3>
           <P>上列部分供应商位于俄罗斯联邦境外，因此用户亦同意其个人信息的跨境传输（2006 年 7 月 27 日第 152-FZ 号联邦法律《个人数据法》第 12 条）。</P>
-          <P>数据会传输至美国（OpenAI、Anthropic、Google、ElevenLabs）。与 AI 助手的语音通话和语音会议的音频，以及 Telegram 中的语音消息，均在俄罗斯联邦境外处理（OpenAI）。跨境传输的详细说明载于《隐私政策》第 3.1 条。</P>
+          <P>数据会传输至美国（OpenAI、Anthropic、Google、ElevenLabs）。与 AI 助手的语音通话和语音会议的音频，以及 Telegram 中的语音消息，均在俄罗斯联邦境外处理（OpenAI）。由 Qwen 或 Kimi 模型处理 AI 请求时，数据还会传输至新加坡（Alibaba Cloud）或中华人民共和国（Moonshot AI）。跨境传输的详细说明载于《隐私政策》第 3.1 条。</P>
 
           <H3>5. 同意的有效期</H3>
           <P>本同意自注册之时起生效，至用户撤回同意或账户被删除时终止。用户有权随时向 support@linkeon.io 发送请求以撤回同意。撤回将导致按照《隐私政策》规定的期限（最长 30 个日历日）删除账户与数据。</P>
