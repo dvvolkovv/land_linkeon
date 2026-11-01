@@ -290,6 +290,19 @@ export function renderLegal(type: LegalType) {
             Data".
           </P>
           <P>
+            <strong>Please note in particular: part of the user's data may be transferred to the
+            People's Republic of China.</strong> The following is transferred to the PRC: the text
+            of the user's messages to an AI assistant together with the conversation history and
+            their profile context — when requests are processed by the Kimi model (vendor
+            Moonshot AI) at the Operator's choice or as a fallback when the Claude model fails (see
+            Section 3). The People's Republic of China is not a party to the Council
+            of Europe Convention for the Protection of Individuals with regard to Automatic
+            Processing of Personal Data and is not included in the list of foreign states providing
+            adequate protection of the rights of personal data subjects. The level of legal
+            protection of personal data in the PRC differs from that established by the legislation
+            of the Russian Federation.
+          </P>
+          <P>
             Data is transferred to the USA (OpenAI, Anthropic, Google, ElevenLabs), including the
             user's voice sample where the feature narrating videos in the user's own voice is
             used. The audio of voice calls and meetings and voice messages in Telegram are
@@ -475,6 +488,17 @@ export function renderLegal(type: LegalType) {
             Some of the vendors listed above are located outside the Russian Federation, and the
             user therefore also consents to the cross-border transfer of their personal data
             (Article 12 of Federal Law No. 152-FZ of 27 July 2006 "On Personal Data").
+          </P>
+          <P>
+            <strong>Data may be transferred, among other destinations, to the People's Republic of
+            China:</strong> the text of the user's messages together with the conversation history
+            and their profile context — when AI requests are processed by the Kimi model (vendor
+            Moonshot AI). The People's
+            Republic of China is not a party to the Council of Europe Convention for the Protection
+            of Individuals with regard to Automatic Processing of Personal Data and is not included
+            in the list of foreign states providing adequate protection of the rights of personal
+            data subjects; the level of legal protection of personal data in the PRC differs from
+            that established by the legislation of the Russian Federation.
           </P>
           <P>
             Data is transferred to the USA (OpenAI, Anthropic, Google, ElevenLabs). The audio of

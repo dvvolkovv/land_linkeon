@@ -308,6 +308,20 @@ export function renderLegal(type: LegalType) {
             Föderalen Gesetzes vom 27.07.2006 Nr. 152-FZ „Über personenbezogene Daten“ zur Folge.
           </P>
           <P>
+            <strong>Wir weisen ausdrücklich darauf hin: Ein Teil der Daten des Nutzers kann in die
+            Volksrepublik China übermittelt werden.</strong> In die VR China übermittelt wird: der
+            Text der Nachrichten des Nutzers an den KI-Assistenten zusammen mit dem Verlauf des
+            Dialogs und dem Kontext seines Profils — wenn Anfragen vom Modell Kimi (Anbieter
+            Moonshot AI) verarbeitet werden, nach Wahl des Verantwortlichen oder als
+            Ausweichlösung bei einem Ausfall des Modells Claude (siehe Abschnitt 3). Die Volksrepublik
+            China ist nicht Vertragspartei des Übereinkommens des Europarats zum Schutz des
+            Menschen bei der automatischen Verarbeitung personenbezogener Daten und ist nicht in
+            der Liste der ausländischen Staaten enthalten, die einen angemessenen Schutz der Rechte
+            der betroffenen Personen gewährleisten. Das Niveau des rechtlichen Schutzes
+            personenbezogener Daten in der VR China weicht von dem durch die Gesetzgebung der
+            Russischen Föderation festgelegten Niveau ab.
+          </P>
+          <P>
             Daten werden in die USA übermittelt (OpenAI, Anthropic, Google, ElevenLabs) — unter
             anderem die Stimmprobe des Nutzers bei Nutzung der Funktion zur Vertonung von Videos
             mit der eigenen Stimme. Das Audio von Sprachanrufen und Meetings sowie
@@ -515,6 +529,17 @@ export function renderLegal(type: LegalType) {
             deshalb willigt der Nutzer auch in die grenzüberschreitende Übermittlung seiner
             personenbezogenen Daten ein (Artikel 12 des Föderalen Gesetzes vom 27.07.2006
             Nr. 152-FZ „Über personenbezogene Daten“).
+          </P>
+          <P>
+            <strong>Daten können unter anderem in die Volksrepublik China übermittelt
+            werden:</strong> der Text der Nachrichten des Nutzers zusammen mit dem Verlauf des
+            Dialogs und dem Kontext seines Profils — wenn KI-Anfragen vom Modell Kimi (Anbieter
+            Moonshot AI) verarbeitet werden. Die Volksrepublik China ist nicht Vertragspartei des Übereinkommens
+            des Europarats zum Schutz des Menschen bei der automatischen Verarbeitung
+            personenbezogener Daten und ist nicht in der Liste der ausländischen Staaten enthalten,
+            die einen angemessenen Schutz der Rechte der betroffenen Personen gewährleisten; das
+            Niveau des rechtlichen Schutzes personenbezogener Daten in der VR China weicht von dem
+            durch die Gesetzgebung der Russischen Föderation festgelegten Niveau ab.
           </P>
           <P>
             Daten werden in die USA übermittelt (OpenAI, Anthropic, Google, ElevenLabs). Das

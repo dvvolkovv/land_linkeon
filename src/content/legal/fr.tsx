@@ -310,6 +310,20 @@ export function renderLegal(type: LegalType) {
             fédérale n° 152-FZ du 27.07.2006 « Sur les données à caractère personnel ».
           </P>
           <P>
+            <strong>Nous attirons tout particulièrement votre attention sur le fait qu’une partie
+            des données de l’utilisateur peut être transférée vers la République populaire de
+            Chine.</strong> Est transféré vers la RPC : le texte des messages adressés par
+            l’utilisateur à l’assistant IA, accompagné de l’historique de la conversation et du
+            contexte de son profil, lorsque les requêtes sont traitées par le modèle Kimi
+            (prestataire Moonshot AI), au choix du Responsable du traitement ou en solution de
+            repli en cas de défaillance du modèle Claude (voir la section 3). La République populaire de Chine n’est
+            pas partie à la Convention du Conseil de l’Europe pour la protection des personnes à
+            l’égard du traitement automatisé des données à caractère personnel et ne figure pas sur
+            la liste des États étrangers assurant une protection adéquate des droits des personnes
+            concernées. Le niveau de protection juridique des données à caractère personnel en RPC
+            diffère de celui établi par la législation de la Fédération de Russie.
+          </P>
+          <P>
             Des données sont transférées vers les États-Unis (OpenAI, Anthropic, Google,
             ElevenLabs), y compris l’échantillon audio de la voix de l’utilisateur lorsque la
             fonction de sonorisation des vidéos par sa propre voix est utilisée. L’audio des
@@ -521,6 +535,18 @@ export function renderLegal(type: LegalType) {
             Russie ; l’utilisateur consent donc également au transfert transfrontalier de ses
             données à caractère personnel (article 12 de la loi fédérale n° 152-FZ du 27.07.2006
             « Sur les données à caractère personnel »).
+          </P>
+          <P>
+            <strong>Des données peuvent être transférées, notamment, vers la République populaire de
+            Chine :</strong> le texte des messages de l’utilisateur accompagné de l’historique de la
+            conversation et du contexte de son profil — lorsque les requêtes IA sont traitées par
+            le modèle Kimi (prestataire Moonshot AI). La République
+            populaire de Chine n’est pas partie à la Convention du Conseil de l’Europe pour la
+            protection des personnes à l’égard du traitement automatisé des données à caractère
+            personnel et ne figure pas sur la liste des États étrangers assurant une protection
+            adéquate des droits des personnes concernées ; le niveau de protection juridique des
+            données à caractère personnel en RPC diffère de celui établi par la législation de la
+            Fédération de Russie.
           </P>
           <P>
             Des données sont transférées vers les États-Unis (OpenAI, Anthropic, Google,

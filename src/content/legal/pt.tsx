@@ -308,6 +308,19 @@ export function renderLegal(type: LegalType) {
             «Sobre os dados pessoais».
           </P>
           <P>
+            <strong>Chamamos expressamente a atenção para o facto de parte dos dados do utilizador
+            poder ser transferida para a República Popular da China.</strong> Para a RPC é transferido:
+            o texto das mensagens do utilizador dirigidas ao assistente de IA, juntamente com o
+            histórico do diálogo e o contexto do seu perfil, quando os pedidos são tratados pelo
+            modelo Kimi (fornecedor Moonshot AI), por escolha do Responsável pelo tratamento ou
+            como via de recurso em caso de falha do modelo Claude (ver o ponto 3). A República Popular
+            da China não é parte na Convenção do Conselho da Europa para a Proteção das Pessoas
+            relativamente ao Tratamento Automatizado de Dados de Carácter Pessoal, nem consta da
+            lista de Estados estrangeiros que asseguram uma proteção adequada dos direitos dos
+            titulares dos dados. O nível de proteção jurídica dos dados pessoais na RPC difere do
+            estabelecido pela legislação da Federação da Rússia.
+          </P>
+          <P>
             Os dados são transferidos para os EUA (OpenAI, Anthropic, Google, ElevenLabs),
             incluindo a amostra áudio da voz do utilizador quando este recorre à funcionalidade de
             narração do vídeo com a própria voz. O áudio das chamadas e reuniões de voz e as
@@ -511,6 +524,16 @@ export function renderLegal(type: LegalType) {
             utilizador dá igualmente o seu consentimento para a transferência internacional dos seus
             dados pessoais (artigo 12.º da Lei Federal n.º 152-FZ, de 27 de julho de 2006, «Sobre os
             dados pessoais»).
+          </P>
+          <P>
+            <strong>Os dados podem ser transferidos, nomeadamente, para a República Popular da
+            China:</strong> o texto das mensagens do utilizador, juntamente com o histórico do
+            diálogo e o contexto do seu perfil, quando os pedidos de IA são tratados pelo modelo
+            Kimi (fornecedor Moonshot AI). A República Popular da China não é parte na Convenção do
+            Conselho da Europa para a Proteção das Pessoas relativamente ao Tratamento Automatizado
+            de Dados de Carácter Pessoal, nem consta da lista de Estados estrangeiros que asseguram
+            uma proteção adequada dos direitos dos titulares dos dados; o nível de proteção jurídica
+            dos dados pessoais na RPC difere do estabelecido pela legislação da Federação da Rússia.
           </P>
           <P>
             Os dados são transferidos para os EUA (OpenAI, Anthropic, Google,
