@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next';
 import Button from '../ui/Button';
 import FadeIn from '../ui/FadeIn';
-import { appUrl } from '../../lib/appUrl';
+import { appUrl, loginUrl } from '../../lib/appUrl';
 
 
 export default function FinalCTA() {
@@ -19,7 +19,7 @@ export default function FinalCTA() {
             <Button variant="primary" size="lg" href={appUrl()} dataCta="final-start" className="!bg-white !text-brand-800 !shadow-none hover:!bg-gray-100 hover:!shadow-xl">
               {t('finalCta.ctaStart')}
             </Button>
-            <Button variant="outline" size="lg" href={appUrl()} dataCta="final-login" className="!bg-transparent !border-white !text-white hover:!bg-white/10 hover:!border-white">
+            <Button variant="outline" size="lg" href={loginUrl()} dataCta="final-login" className="!bg-transparent !border-white !text-white hover:!bg-white/10 hover:!border-white">
               {t('finalCta.ctaLogin')}
             </Button>
           </div>

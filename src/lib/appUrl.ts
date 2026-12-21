@@ -50,3 +50,12 @@ export function appUrl(path = '/', extra?: Record<string, string>): string {
     return APP;
   }
 }
+
+// Кнопки «Войти». Без ?login=1 новое устройство встречает в кабинете проба
+// без входа (чат с Романом), хотя человек нажал именно «Войти». Кабинет
+// понимает ?login=1 как «сразу экран входа» (spirits_front,
+// decideUnauthEntry: loginRequested). Кнопки «Начать» ведут на appUrl() —
+// туда, где проба.
+export function loginUrl(): string {
+  return appUrl('/', { login: '1' });
+}

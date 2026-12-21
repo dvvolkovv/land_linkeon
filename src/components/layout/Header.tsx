@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { Menu, X } from 'lucide-react';
 import Button from '../ui/Button';
 import LangSwitcher from '../ui/LangSwitcher';
-import { appUrl } from '../../lib/appUrl';
+import { appUrl, loginUrl } from '../../lib/appUrl';
 
 const LINKS = [
   { href: '#features', key: 'header.nav.features' },
@@ -83,7 +83,7 @@ export default function Header({ homeHref }: Props = {}) {
 
         <div className="hidden lg:flex items-center gap-3">
           <LangSwitcher />
-          <Button variant="ghost" size="md" href={appUrl()} dataCta="header-login" className="whitespace-nowrap">{t('header.cta.login')}</Button>
+          <Button variant="ghost" size="md" href={loginUrl()} dataCta="header-login" className="whitespace-nowrap">{t('header.cta.login')}</Button>
           <Button variant="primary" size="md" href={appUrl()} dataCta="header-start" className="whitespace-nowrap">{t('header.cta.start')}</Button>
         </div>
 
@@ -126,7 +126,7 @@ export default function Header({ homeHref }: Props = {}) {
             ))}
             <div className="mt-auto flex flex-col gap-3">
               <LangSwitcher />
-              <Button variant="outline" size="lg" href={appUrl()} dataCta="header-login">{t('header.cta.login')}</Button>
+              <Button variant="outline" size="lg" href={loginUrl()} dataCta="header-login">{t('header.cta.login')}</Button>
               <Button variant="primary" size="lg" href={appUrl()} dataCta="header-start">{t('header.cta.start')}</Button>
             </div>
           </div>
