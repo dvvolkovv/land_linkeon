@@ -24,6 +24,12 @@ test.describe('landing smoke', () => {
       await expect(button).toBeVisible();
       await expect(button).toHaveAttribute('href', /^https:\/\/my\.linkeon\.io/);
     }
+    // «Войти» — сразу на экран входа (?login=1), «Начать» — в пробу без входа.
+    await expect(page.locator('[data-cta="header-login"]')).toHaveAttribute('href', /[?&]login=1(&|$)/);
+    await expect(page.locator('[data-cta="header-start"]')).not.toHaveAttribute('href', /[?&]login=1(&|$)/);
+    for (const link of await page.locator('[data-cta="final-login"]').all()) {
+      await expect(link).toHaveAttribute('href', /[?&]login=1(&|$)/);
+    }
   });
 
   // Рублёвая витрина существует только на русской странице, поэтому локаль
